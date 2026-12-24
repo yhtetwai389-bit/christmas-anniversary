@@ -1,1 +1,55 @@
+<!doctype html>
+<html lang="my">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#160f25"><meta name="description" content="A Christmas love story — seven years together.">
+  <title>Our Christmas Story · 7 Years Together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="topbar"><a class="brand" href="#" aria-label="Our Christmas Story"><span class="brand-star">✦</span> OUR CHRISTMAS STORY</a><button class="edit-open" id="editOpen">✎ Edit my story</button></header>
+  <main class="shell">
+    <section class="hero-intro"><p class="eyebrow">DECEMBER 25, 2019 — DECEMBER 25, 2026</p><h1>Seven years of <em>you & me.</em></h1><p class="intro-copy">A little Christmas magic, made for the person who makes every day feel special.</p></section>
+    <nav class="steps" aria-label="Story stages"><button class="step active" data-go="1"><i>01</i><span>Surprise</span></button><b></b><button class="step" data-go="2"><i>02</i><span>Memories</span></button><b></b><button class="step" data-go="3"><i>03</i><span>Letter</span></button><b></b><button class="step" data-go="4"><i>04</i><span>Forever</span></button></nav>
 
+    <section class="stage active" id="stage1">
+      <div class="stage-heading"><p class="eyebrow">A CHRISTMAS QUESTION</p><h2>Before the magic begins…</h2><p>ဒီနေ့ဟာ ငါတို့နှစ်ယောက်အတွက် ဘာနေ့လဲ</p></div>
+      <div class="question-card" id="questionCard"><div class="mini-tree">✦</div><label for="answer">Your answer</label><input id="answer" type="text" autocomplete="off" placeholder="အဖြေကို ဒီမှာရေးပါ…"><p class="hint" id="answerHint">အဖြေမှန်မှသာ Christmas surprise ကို ဖွင့်လို့ရမယ်နော်။</p><button class="primary" id="checkAnswer">အဖြေစစ်မယ် <span>→</span></button></div>
+      <div class="scene-wrap hidden" id="scene1"><div class="scene-top"><span>✦ A LITTLE CHRISTMAS MIRACLE ✦</span><span id="scene1Count">01 / 09</span></div><div class="story-frame"><img id="scene1Frame" src="assets/stage1-frame-1.webp" alt="Christmas story animation frame"></div><div class="scene-caption" id="scene1Caption">A little surprise is on its way…</div><div class="scene-controls"><button class="ghost" id="scene1Replay">↻ Replay</button><button class="primary" id="scene1Next">Continue to memories →</button></div><div class="frame-dots" id="dots1"></div></div>
+    </section>
+
+    <section class="stage" id="stage2">
+      <div class="stage-heading"><p class="eyebrow">CHAPTER TWO · OUR LITTLE UNIVERSE</p><h2>Every memory is a gift.</h2><p>နှစ်တွေကြာလာပေမဲ့ အမှတ်တရတိုင်းက အဖိုးတန်နေဆဲပါ။</p></div>
+      <div class="music-card"><div class="vinyl">♫</div><div class="track"><strong id="songTitle">Without You</strong><span id="songArtist">ဖြိုးပြည့်စုံ × နန်းရွှေယီ</span><small>OUR SONG · PLAY IT WHENEVER YOU MISS ME</small></div><button class="play" id="playSong" aria-label="Play or pause song">▶</button><audio id="audio" preload="metadata"></audio></div>
+      <p class="section-label">OUR PHOTO ALBUM <span>04 — 05 MEMORIES</span></p><div class="memory-grid" id="memoryGrid"><div class="memory-placeholder">Add your photos using <b>Edit my story</b> ↑</div></div>
+      <div class="stage-actions"><button class="ghost back" data-back="1">← Back</button><button class="primary" data-next="3">Open my letter →</button></div>
+    </section>
+
+    <section class="stage" id="stage3">
+      <div class="stage-heading"><p class="eyebrow">CHAPTER THREE · FROM MY HEART</p><h2>A letter for you.</h2><p>စာအိတ်လေးကို ဖွင့်ကြည့်ပါဦး။</p></div>
+      <button class="envelope" id="envelope" aria-label="Open love letter"><span class="wax">♥</span><span class="env-label">TO MY LOVE</span><span class="tap-label">TAP TO OPEN</span></button>
+      <article class="letter hidden" id="letter"><div class="letter-date">DECEMBER 25, 2026</div><h3>My dearest love,</h3><div id="letterText" class="letter-body" contenteditable="true" spellcheck="false">ဒီဇင်ဘာ ၂၅ ရက်နေ့လေးမှာ မင်းရဲ့အချစ်ကို လက်ခံခွင့်ရခဲ့တာက ငါ့ဘဝရဲ့ အလှဆုံး Christmas လက်ဆောင်ပါ။ ၇ နှစ်တာလုံး အတူရှိပေးခဲ့လို့ ကျေးဇူးတင်ပါတယ်။ နောက်လာမယ့်နှစ်တွေမှာလည်း မင်းနဲ့အတူ အမှတ်တရအသစ်တွေ ဖန်တီးချင်တယ်။</div><p class="signature">With all my love, <span>♡</span></p><div class="letter-photos" id="letterPhotos"></div></article>
+      <div class="stage-actions"><button class="ghost back" data-back="2">← Back</button><button class="primary" id="letterContinue">Continue →</button></div>
+      <div class="warning hidden" id="warning"><div class="warning-icon">✦</div><h3>ခဏလေး… သေချာစဉ်းစားပေးနော်။</h3><p>နောက်ဆုံးအံ့ဩစရာလေးကို ဖွင့်ဖို့ အဆင်သင့်ဖြစ်ပြီလား။</p><button class="ghost" id="think">စဉ်းစားပေးမယ်</button><button class="primary hidden" id="goFinal">ဆက်သွားမည် →</button></div>
+    </section>
+
+    <section class="stage" id="stage4">
+      <div class="scene-wrap final-scene"><div class="scene-top"><span>✦ THE QUESTION OF FOREVER ✦</span><span id="scene4Count">01 / 09</span></div><div class="story-frame"><img id="scene4Frame" src="assets/stage4-frame-1.webp" alt="Christmas proposal story frame"></div><div class="scene-caption" id="scene4Caption">One more Christmas wish…</div><div class="scene-controls"><button class="ghost" id="scene4Replay">↻ Replay</button></div><div class="frame-dots" id="dots4"></div></div>
+      <div class="final-message"><p class="eyebrow">DECEMBER 25, 2019 — DECEMBER 25, 2026</p><h2 id="finalTitle">7 Years Together <span>♡</span></h2><p id="finalText">မင်းဟာ ငါ့ဘဝထဲ ရောက်လာခဲ့တဲ့ အလှဆုံး Christmas လက်ဆောင်ပါ။ အမြဲတမ်း မင်းကိုပဲ ချစ်နေမယ်။</p><div class="final-sign">Always yours · 25.12.2026</div></div>
+      <div class="stage-actions"><button class="ghost back" data-back="3">← Back</button><button class="primary" id="restart">Watch our story again ↻</button></div>
+    </section>
+    <footer>MADE WITH LOVE <span>♥</span> · OUR CHRISTMAS, OUR STORY</footer>
+  </main>
+
+  <dialog id="editor"><div class="editor-head"><div><p class="eyebrow">MAKE IT YOURS</p><h2>Edit your story</h2></div><button class="close" id="editClose">×</button></div><p class="editor-note">ပြင်ဆင်ထားတာတွေကို ဒီဖုန်းရဲ့ Browser storage ထဲမှာ သိမ်းထားပေးမယ်။ ဓာတ်ပုံ၊ ဗီဒီယိုနဲ့ သီချင်းဖိုင်တွေကို ကိုယ်တိုင်ရွေးထည့်နိုင်ပါတယ်။</p>
+    <label>Song title<input id="editSongTitle" value="Without You"></label><label>Artist<input id="editSongArtist" value="ဖြိုးပြည့်စုံ × နန်းရွှေယီ"></label><label>Choose your song (MP3 / audio)<input type="file" id="songFile" accept="audio/*"></label>
+    <label>Stage 1 video (MP4 / WebM)<input type="file" id="stage1VideoFile" accept="video/mp4,video/webm"></label><label>Stage 4 video (MP4 / WebM)<input type="file" id="stage4VideoFile" accept="video/mp4,video/webm"></label><label>Stage 2 photos (4–5 images)<input type="file" id="memoryFiles" accept="image/*" multiple></label><div class="upload-help" id="memoryHelp">No custom photos selected yet.</div>
+    <label>Love letter<textarea id="editLetter" rows="5"></textarea></label><label>Letter photos (4–6 images)<input type="file" id="letterFiles" accept="image/*" multiple></label><div class="upload-help" id="letterHelp">No letter photos selected yet.</div>
+    <label>Final title<input id="editFinalTitle" value="7 Years Together ♡"></label><label>Final message<textarea id="editFinalText" rows="3"></textarea></label><div class="editor-actions"><button class="ghost" id="resetEdits">Reset defaults</button><button class="primary" id="saveEdits">Save changes ✓</button></div>
+    <p class="editor-note small">Tip: Website ဖိုင်ကို အွန်လိုင်းတင်တဲ့အခါ သီချင်းမူပိုင်ခွင့်ကို သေချာစစ်ပါ။ သီချင်းဖိုင်ကို မင်းပိုင်ဆိုင်ထားတဲ့ audio file နဲ့ ထည့်သုံးပါ။</p>
+  </dialog>
+  <script src="app.js"></script>
+</body></html>
